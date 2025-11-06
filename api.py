@@ -69,6 +69,7 @@ class Mouse(Resource):
         db.session.commit()
         return '', 204
     
+    # this is the format in the url section
 api.add_resource(Mice, "/api/mice")
 api.add_resource(Mouse, "/api/mice/<int:id>")
 
